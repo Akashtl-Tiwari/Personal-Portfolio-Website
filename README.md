@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="desktop" src="https://github.com/user-attachments/assets/f34f8588-c20f-476f-8825-168ddd0db706" /><img width="1920" height="1080" alt="desktop" src="https://github.com/user-attachments/assets/8acb5032-b0df-4d4b-87ae-0007c6885f22" /># Personal Portfolio Website
+# Personal Portfolio Website
 
 A modern, responsive portfolio website showcasing skills, projects, and professional information. Built with HTML5, CSS3, JavaScript, and Bootstrap 5.
 
