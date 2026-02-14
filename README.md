@@ -1,4 +1,4 @@
-# Personal Portfolio Website
+<img width="1920" height="1080" alt="desktop" src="https://github.com/user-attachments/assets/f34f8588-c20f-476f-8825-168ddd0db706" /><img width="1920" height="1080" alt="desktop" src="https://github.com/user-attachments/assets/8acb5032-b0df-4d4b-87ae-0007c6885f22" /># Personal Portfolio Website
 
 A modern, responsive portfolio website showcasing skills, projects, and professional information. Built with HTML5, CSS3, JavaScript, and Bootstrap 5.
 
@@ -14,15 +14,16 @@ A modern, responsive portfolio website showcasing skills, projects, and professi
 
 ## 🚀 Live Demo
 
-Visit the live website: [https://akashtl-tiwari.github.io](https://akashtl-tiwari.github.io)
+Visit the live website: [https://akashtl-tiwari.github.io/Personal-Portfolio-Website/]
 
 ## 📸 Screenshots
 
 ### Desktop View
-![Desktop View](screenshots/desktop.png)
+<img width="1920" height="1080" alt="desktop" src="https://github.com/user-attachments/assets/442d6036-aac9-4156-8c82-39da349d9bf1" />
+
 
 ### Mobile View
-![Mobile View](screenshots/mobile.png)
+<img width="720" height="1600" alt="mobile" src="https://github.com/user-attachments/assets/836905e3-9bfc-479a-af47-5fbfeb55cb05" />
 
 ## 🛠️ Technologies Used
 
@@ -256,7 +257,7 @@ This project is open source and available under the [MIT License](LICENSE).
 
 **Akash Tiwari**
 - GitHub: [@Akashtl-Tiwari](https://github.com/Akashtl-Tiwari)
-- LinkedIn: [Akash Tiwari](https://linkedin.com/in/akashtiwari)
+- LinkedIn: [Akash Tiwari](https://linkedin.com/in/akash-tiwari-641163294)
 - Email: akash.tiwari@example.com
 
 ## 🙏 Acknowledgments
